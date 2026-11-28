@@ -1,0 +1,10 @@
+{
+  "description": "Organize tasks, calendar events, and diary notes in a customizable desktop app with widget and notebook views, local storage, and user-created themes.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
